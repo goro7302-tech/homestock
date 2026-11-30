@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "slug": "going-solo-in-japan-foreign-freelancer-setup",
+      "title": "Going Solo in Japan: The Foreign Freelancer's Setup Playbook",
+      "subtitle": "Set yourself up as a freelancer in Japan in the right order, from visa check and kaigyō todoke to your first tax return, without the costly surprises that catch most newcomers.",
+      "category": "Business",
+      "tags": [
+        "freelancing",
+        "self-employment",
+        "kojin jigyo nushi",
+        "invoice system",
+        "Freelance Act",
+        "kakutei shinkoku",
+        "working in Japan",
+        "business"
+      ],
+      "priceUsd": 12,
+      "readingMinutes": 17,
+      "publishedAt": "2026-11-30",
+      "cover": {
+        "emoji": "🧾",
+        "hue": 205
+      },
+      "aiAssisted": true,
+      "checkoutUrl": "",
+      "tableOfContents": [
+        "Before You Quit: What Your Visa Actually Allows",
+        "Becoming a Kojin Jigyō Nushi: Your Filing Week",
+        "The Invoice System: Register or Not?",
+        "Contracts, Purchase Orders and the Freelance Act",
+        "Getting Paid: Invoices, Payment Terms and Withholding Tax",
+        "Insurance, Pension and Resident Tax: The Bills Nobody Warns You About",
+        "Your First Kakutei Shinkoku and the Year-One Calendar"
+      ],
+      "previewMarkdown": "## Why this guide exists\n\nEvery year, many foreign residents in Japan make the same leap. They leave a company job, or arrive with a skill and a laptop, and start working for themselves. Japan is a good place to do it. Corporate clients generally pay on schedule, a law that took effect in late 2024 gives freelancers real protection against vague orders and late payment, and registering as a sole proprietor costs nothing.\n\nThe trouble is the **order of operations**. Freelancers in Japan rarely get burned by the work itself. They get burned by:\n\n- a status of residence that did not actually cover self-employment,\n- an invoice their client could not use for tax purposes,\n- a National Health Insurance bill calculated on last year's salary,\n- a resident tax notice arriving in June when cash is at its lowest.\n\nThis guide walks you through setup in the sequence that avoids those traps, with the Japanese terms you will see on every form and in every client email.\n\n### Answer these three questions before you do anything else\n\n1. **What does my status of residence (在留資格, zairyū shikaku) permit?** Some statuses let you do any work. Others are tied to a field of activity. A few allow almost nothing without extra permission. This decides whether freelancing is an option at all.\n2. **Who will pay me?** Japanese companies, overseas companies or individual consumers? If it is Japanese businesses, the invoice system (インボイス制度, inboisu seido) will shape your pricing from day one.\n3. **How much cash do I need for year one's fixed costs?** Health insurance, pension and resident tax do not shrink just because your first months are slow. Several are based on *last year's* income.\n\nWrite your answers down. Every later section refers back to them.\n\n> This guide explains how the system generally works so you can ask the right questions. It is not legal, tax or immigration advice. Rules and amounts change; always confirm with the official source named in each section, or with a licensed professional."
+    },
+    {
       "slug": "renting-an-apartment-in-japan-as-a-foreigner",
       "title": "Keys in Hand: Renting an Apartment in Japan as a Foreigner",
       "subtitle": "Read listings like a local, predict your true move-in cost, pass tenant screening, and get your deposit back when you leave.",

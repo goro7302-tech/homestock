@@ -4,7 +4,7 @@
 
 - **サイト**: `store/`(静的HTML、GitHub Pagesでそのまま動きます → `https://homestock.app/store/`)
 - **自動執筆**: `scripts/store/generate-article.mjs`(Claude APIでガイドを1本生成)
-- **自動公開**: `.github/workflows/store-auto-publish.yml`(毎週日・水の23:17 JSTに実行。月・木の朝には新しいガイドができています)
+- **自動公開**: `.github/workflows/store-auto-publish.yml`(毎週日・水の23:00 JSTに実行。月・木の朝には新しいガイドができています)
 
 ## 仕組み
 

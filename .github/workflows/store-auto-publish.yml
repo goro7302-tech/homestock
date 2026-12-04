@@ -2,8 +2,10 @@ name: Dashi Press — auto-publish a new guide
 
 on:
   schedule:
-    # Every Monday and Thursday, 10:17 JST (01:17 UTC)
-    - cron: '17 1 * * 1,4'
+    # Sunday and Wednesday 23:17 JST (14:17 UTC), so guides are ready on Monday and Thursday.
+    # GitHub often starts scheduled runs hours late (and occasionally skips one), so run the
+    # night before: even a long delay still finishes by the next morning.
+    - cron: '17 14 * * 0,3'
   workflow_dispatch:
     inputs:
       category:

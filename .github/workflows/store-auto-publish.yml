@@ -55,6 +55,10 @@ jobs:
         working-directory: scripts/store
         run: node render-pdf.mjs "out/${{ steps.gen.outputs.slug }}.md"
 
+      - name: Render Gumroad cover and thumbnail
+        working-directory: scripts/store
+        run: node render-covers.mjs "${{ steps.gen.outputs.slug }}"
+
       # The paid full text is kept OUT of the public repo: download the PDF from the
       # run's artifacts and upload it to your checkout platform.
       - name: Upload full guide (private artifact)
@@ -72,6 +76,6 @@ jobs:
         run: |
           git config user.name "dashi-press-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add store/data/articles.json
+          git add store/data/articles.json store/covers
           git commit -m "Store: add guide: $TITLE"
           git push

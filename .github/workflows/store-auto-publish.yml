@@ -59,8 +59,8 @@ jobs:
         working-directory: scripts/store
         run: node render-covers.mjs "${{ steps.gen.outputs.slug }}"
 
-      # The paid full text is kept OUT of the public repo: download the PDF from the
-      # run's artifacts and upload it to your checkout platform.
+      # The paid full text is kept OUT of the public repo: download the PDF (and the Gumroad
+      # thumbnail) from the run's artifacts and upload them to your checkout platform.
       - name: Upload full guide (private artifact)
         uses: actions/upload-artifact@v4
         with:
@@ -68,6 +68,7 @@ jobs:
           path: |
             scripts/store/out/${{ steps.gen.outputs.slug }}.pdf
             scripts/store/out/${{ steps.gen.outputs.slug }}.md
+            store/covers/${{ steps.gen.outputs.slug }}-thumb.png
           retention-days: 90
 
       - name: Commit preview to the store

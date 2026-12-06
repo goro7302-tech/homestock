@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /scripts/
+
+Sitemap: https://homestock.app/sitemap.xml
